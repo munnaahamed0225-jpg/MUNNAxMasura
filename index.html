@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta name="theme-color" content="#061426">
+<title>A Little Surprise For You 💙</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2339D5FF' d='M16 28S3 20 3 11a7 7 0 0 1 13-4 7 7 0 0 1 13 4c0 9-13 17-13 17z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<div id="loader" role="status"><div class="loader-heart"></div><p>Preparing something special…</p></div>
+
+<div class="sky" aria-hidden="true"><div class="rays"></div><canvas id="sky"></canvas></div>
+<canvas id="burst" aria-hidden="true"></canvas>
+<div id="progress" aria-hidden="true"></div>
+
+<main>
+  <section id="opening" class="scene">
+    <div class="moon" aria-hidden="true"></div>
+    <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+    <h1 class="script">Hey Angry Bird... 💙</h1>
+    <p class="lead">Someone made something special for you.</p>
+    <div class="envelope" id="envelope" aria-hidden="true">
+      <div class="env-back"></div>
+      <div class="env-card"><span>For Angry Bird</span><small>💙</small></div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal"></div>
+    </div>
+    <button class="btn primary" id="openBtn">OPEN YOUR SURPRISE</button>
+  </section>
+
+  <div id="story-root" hidden>
+    <section id="gallery" class="scene">
+      <p class="eyebrow">OUR MEMORIES</p>
+      <h2 id="galleryTitle" tabindex="-1">Every picture, a little smile</h2>
+      <div class="stage" id="stage" role="group" aria-roledescription="slideshow" aria-label="Photo slideshow" tabindex="0">
+        <img class="backdrop" id="backdrop" alt="">
+        <div class="slides" id="slides"></div>
+        <div class="interlude" id="interlude"><p></p></div>
+      </div>
+      <p class="caption" id="caption" aria-live="polite"></p>
+      <div class="bar"><i id="slideBar"></i></div>
+      <div class="controls">
+        <button class="round" id="prevBtn" aria-label="Previous photo">‹</button>
+        <button class="btn" id="pauseBtn">Pause</button>
+        <button class="round" id="nextBtn" aria-label="Next photo">›</button>
+        <span class="counter" id="counter">1 / 14</span>
+      </div>
+      <div class="timeline" id="timeline" aria-label="Photo timeline"></div>
+    </section>
+
+    <section id="world" class="scene">
+      <h2>OUR LITTLE WORLD</h2>
+      <div class="notes">
+        <p class="glass type">2026 amar jonno sob dik diye perfect chilo na. Kintu ei bochorer sobcheye sundor paoa tumi, Angry Bird.</p>
+        <p class="glass type">Tomar rag, amar rag vangano... amader chotto ekta golpo.</p>
+        <p class="glass type">Some people make an ordinary year extraordinary.</p>
+        <p class="glass type">Little moments become beautiful memories.</p>
+      </div>
+    </section>
+
+    <section id="letter" class="scene">
+      <p class="eyebrow">A LETTER FOR YOU</p>
+      <article class="paper" id="paper">
+        <p class="script salute">Angry Bird,</p>
+        <p>2026 sale ami hoyto nijer jonno onek kichui paini. Onek shopno opurno theke geche. Kintu ei bochorer amar sobcheye sundor paoa tumi.</p>
+        <p>Tomake notun bochore sundor ekta gift dite amar onek iccha kore. Tomar pochonder jinish gulo dite iccha kore. Kintu ekhon hoyto amar sei samorthyo nei.</p>
+        <p>Tai ei chotto website ta nijer moto kore toiri korlam. Ekhane amader kichu chobi, kichu smriti ar amar moner kichu kotha rekhechi.</p>
+        <p>Tomar rag, obhiman ar amar rag vangano—sob kichur majheo amader bhalobashar golpota amar kache onek special.</p>
+        <p>2027 sale tomar sob shopno puron hok. Tumi onek valo thako, hasikhushi thako. Amader bhalobasha aro sundor hok.</p>
+        <p class="wish">Happy New Year 2027, Angry Bird!</p>
+        <p class="script sign">— Problem 💙</p>
+      </article>
+    </section>
+
+    <section id="heart" class="scene">
+      <p class="eyebrow">ONE MORE THING</p>
+      <h2>Tap the heart</h2>
+      <button class="bigheart" id="bigHeart" aria-label="Tap the heart to reveal a message">
+        <svg viewBox="0 0 200 180" aria-hidden="true">
+          <defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bdeaff"/><stop offset=".45" stop-color="#39D5FF"/><stop offset="1" stop-color="#1b67d1"/></linearGradient></defs>
+          <path fill="url(#hg)" d="M100 170C45 132 12 100 12 62 12 34 34 14 60 14c18 0 32 10 40 24 8-14 22-24 40-24 26 0 48 20 48 48 0 38-33 70-88 108z"/>
+        </svg>
+      </button>
+      <p class="reveal glass" id="heartMsg" aria-live="polite">Ei heart-er protita dhuk-dhuk bole:<br><strong>Angry Bird, tumi amar kache onek special. 💙</strong></p>
+      <button class="btn" id="secretBtn" aria-expanded="false" hidden>A secret message 🤫</button>
+      <p class="reveal glass" id="secretMsg">Rag korle-o tumi amar Angry Bird.<br>Ar tomar rag vangate Problem sob somoy ready. 🐦💙</p>
+    </section>
+
+    <section id="finale" class="scene">
+      <canvas id="fireworks" aria-hidden="true"></canvas>
+      <div class="finale-text">
+        <h2 class="year"><span>HAPPY NEW YEAR</span><b>2027</b></h2>
+        <p class="to">TO MY ANGRY BIRD 🐦💙</p>
+        <p>2026-er best paoa tumi.</p>
+        <p>Notun bochorer protita din tomar jonno sundor hok.</p>
+        <p class="script sign">With Love,<br>Problem 💙</p>
+        <div class="controls">
+          <button class="btn primary" id="replayBtn">Replay Our Story</button>
+          <button class="btn" id="musicAgainBtn">Play Music Again</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div class="player" id="player" hidden>
+  <button class="round" id="playBtn" aria-label="Play music">▶</button>
+  <div class="track">
+    <strong>Nazar Lagi</strong>
+    <small>Akanksha Choudhary · Goldie Sohel · Asees Kaur</small>
+    <div class="bar"><i id="songBar"></i></div>
+  </div>
+  <canvas id="viz" width="56" height="32" aria-hidden="true"></canvas>
+  <button class="round" id="muteBtn" aria-label="Mute">🔊</button>
+  <input type="range" id="volume" min="0" max="1" step="0.01" value="0.8" aria-label="Volume">
+</div>
+
+<div class="toast" id="toast" role="alert" hidden></div>
+
+<audio id="song" src="assets/music/nazar-lagi.mp3" preload="auto" playsinline></audio>
+<noscript><p class="toast">Please turn on JavaScript to open your surprise.</p></noscript>
+<script src="js/script.js"></script>
+</body>
+</html>
